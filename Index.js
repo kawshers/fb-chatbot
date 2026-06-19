@@ -71,5 +71,5 @@ async function sendMessage(recipientId, text) {
     })
   });
 }
-
-app.listen(3000, () => console.log('Bot চালু আছে!'));}
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => console.log('Bot চালু আছে! Port:', PORT));
